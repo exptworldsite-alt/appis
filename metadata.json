@@ -1,0 +1,6 @@
+{
+  "name": "Halal Player",
+  "description": "Offline pure-black Liquid Glass video player with high-precision adult & violence scene blackout, blur, and auto-skip.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
